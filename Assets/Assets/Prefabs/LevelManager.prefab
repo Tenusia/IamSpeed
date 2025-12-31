@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6090714596409352911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7742105739536235514}
+  - component: {fileID: 8282755950122259564}
+  m_Layer: 0
+  m_Name: LevelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7742105739536235514
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6090714596409352911}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8282755950122259564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6090714596409352911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e601dea8c3fa40a4aa0d86d87746aa6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  startFloor: {fileID: 5168887586337323432, guid: c30a4c5d1a8c0e749bd32b8cbb43cc51, type: 3}
+  floorsToLoad:
+  - {fileID: 2707488574309108475, guid: f6753af42fac5174b8825b2ec0bdde75, type: 3}
+  - {fileID: 3554787579721690933, guid: e953b8f085482df4f80feeeca2fc6e16, type: 3}
+  - {fileID: 5382826895475883479, guid: 700fb683c6008874a83c9ab088f2533e, type: 3}
+  - {fileID: 7430587624364146458, guid: 3a6b88c8c944747448cedaec3d6c277b, type: 3}
+  - {fileID: 8645455602752089584, guid: 323a91cacd1a3714cb3badb81b3bef66, type: 3}
+  - {fileID: 6211346749696880492, guid: 8210bc8ae3c2325409030250ec8ac5de, type: 3}
+  endFloor: {fileID: 9016554786727014232, guid: 11113d9a134ad6f4a8bd63095c1b388c, type: 3}
+  enemyCars:
+  - {fileID: 5996018667146028510, guid: 924956b4692b11a4999ad5fafbeece96, type: 3}
+  spawnEnemyPoints:
+  - {fileID: 3920452138159836242, guid: bcfd1183e4e65b344b4e79b6b00a04c7, type: 3}
+  - {fileID: 6210376017234702634, guid: 48ea1d16d4180a84aa56ab61cd0c053c, type: 3}
+  floorRemoveDistance: -160
+  floorSpeed: 20
+  floorSpeedupTime: 5
+  enemySpeedModifier: 0.5
+  enemySpawnTime: 5
